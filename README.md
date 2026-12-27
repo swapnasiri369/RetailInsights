@@ -44,6 +44,8 @@ npm.cmd run dev
 
 Open the Vite URL shown in the terminal (normally `http://localhost:5173`). Vite proxies `/api` requests to the Flask server.
 
+For the deployed frontend, set `VITE_API_BASE_URL` to the backend API URL, including `/api` (for example, `https://retailinsights-backend.onrender.com/api`), in the frontend hosting provider's build environment and redeploy. In PowerShell, run the production build with `npm.cmd --prefix frontend run build` from the project root.
+
 ### Configuration
 
 Copy `.env.example` to `.env` at the project root and adjust values if needed. `RETAILINSIGHTS_DATABASE` can be an absolute path or a path relative to the project root. Defaults work without a `.env` file.
